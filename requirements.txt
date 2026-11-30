@@ -1,0 +1,10 @@
+deepagents>=0.7.43
+langchain>=1.5
+langchain-anthropic
+langchain-openai
+fastapi>=0.115
+uvicorn[standard]
+ddgs>=9
+python-dotenv
+httpx
+pytest
